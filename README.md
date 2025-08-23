@@ -116,15 +116,14 @@ Compete with other players in various categories:
 - ✅ **Leaderboards** - Compete with other players
 - ✅ **Mobile Optimized** - Fully responsive design
 - ✅ **Google OAuth** - Secure authentication
-- ✅ **MySQL Database** - Persistent game state
+- ✅ **Daily Quests** - Special challenges with rewards
+- ✅ **Marketplace** - Trade with other players
+- ✅ **Daily Rewards** - Login bonuses
+- ✅ **Guild System** - Team up with friends
 
 ## 🚀 **Upcoming Features**
 
-- 🔄 **Daily Quests** - Special challenges with rewards
-- 🏪 **Marketplace** - Trade with other players
 - 🎵 **Sound Effects** - Immersive audio experience
-- 🎁 **Daily Rewards** - Login bonuses
-- 🏘️ **Guild System** - Team up with friends
 - 📱 **PWA Support** - Install as mobile app
 - 🔔 **Push Notifications** - Get notified when crops are ready
 
